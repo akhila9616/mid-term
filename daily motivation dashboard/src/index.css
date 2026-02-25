@@ -1,0 +1,14 @@
+/* Global Reset */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #dbeafe, #fbcfe8);
+  min-height: 100vh;
+  padding: 20px;
+}
